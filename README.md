@@ -8,4 +8,4 @@ Static files only (`index.html`, `styles.css`, `robots.txt`, `sitemap.xml`). No 
 
 Contact is via [LinkedIn](https://linkedin.com/in/zachary-hooper-05696420a) and [GitHub](https://github.com/zachoop-cmd).
 
-Typefaces are [Instrument Serif](fonts/InstrumentSerif-OFL.txt) and [Source Sans 3](fonts/SourceSans3-OFL.txt), both under the SIL Open Font License.
+Typefaces are [Outfit](fonts/Outfit-OFL.txt), [Instrument Serif](fonts/InstrumentSerif-OFL.txt), [Source Sans 3](fonts/SourceSans3-OFL.txt), and [DM Mono](fonts/DMMono-OFL.txt), all under the SIL Open Font License.
